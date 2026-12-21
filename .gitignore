@@ -1,0 +1,16 @@
+# Ignore Synthea CSV source data
+*.csv
+
+# Ignore ZIP files
+*.zip
+
+# Ignore credentials
+.env
+.env.*
+*.pem
+*.p8
+*.key
+
+# Ignore temporary files
+*.log
+*.tmp
